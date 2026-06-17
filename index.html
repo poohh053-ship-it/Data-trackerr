@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Coffee Plantation Workforce Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage" class="login-page">
+
+<div class="login-container">
+
+<h1>☕ CoffeeTrack Pro</h1>
+
+<p>Smart Coffee Plantation Workforce Management</p>
+
+<input
+type="text"
+id="username"
+placeholder="Admin Username">
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button onclick="login()">
+Login
+</button>
+
+</div>
+
+</div>
+
+<!-- DASHBOARD -->
+
+<div id="dashboardPage" style="display:none;">
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+☕ CoffeeTrack Pro
+</div>
+
+<ul>
+
+<li><a href="#dashboard">Dashboard</a></li>
+
+<li><a href="#workers">Workers</a></li>
+
+<li><a href="#attendance">Attendance</a></li>
+
+<li><a href="#gps">GPS</a></li>
+
+<li><a href="#reports">Reports</a></li>
+
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>
+Smart Coffee Plantation
+Workforce Management System
+</h1>
+
+<p>
+RFID Attendance | GPS Tracking |
+Workforce Monitoring | Reports
+</p>
+
+</section>
+
+<!-- DASHBOARD -->
+
+<section id="dashboard">
+
+<h2>Dashboard</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fas fa-users"></i>
+
+<h3>Total Workers</h3>
+
+<h1 id="workerCount">0</h1>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-user-check"></i>
+
+<h3>Present Today</h3>
+
+<h1 id="presentCount">0</h1>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-chart-line"></i>
+
+<h3>Field Productivity</h3>
+
+<h1 id="efficiency">100%</h1>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WORKER MANAGEMENT -->
+
+<section id="workers">
+
+<h2>Add Worker</h2>
+
+<div class="form-box">
+
+<input
+type="text"
+id="workerName"
+placeholder="Worker Name">
+
+<input
+type="text"
+id="workerId"
+placeholder="Worker ID">
+
+<input
+type="text"
+id="workerMobile"
+placeholder="Mobile Number">
+
+<button onclick="addWorker()">
+Add Worker
+</button>
+
+</div>
+
+<table id="workerTable">
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Mobile</th>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ATTENDANCE -->
+
+<section id="attendance">
+
+<h2>Attendance Records</h2>
+
+<table id="attendanceTable">
+
+<tr>
+
+<th>Time</th>
+
+<th>Status</th>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- GPS -->
+
+<section id="gps">
+
+<h2>GPS Monitoring</h2>
+
+<div class="gps-box">
+
+<div class="worker-location">
+🟢 Worker A - Coffee Block A
+</div>
+
+<div class="worker-location">
+🟢 Worker B - Coffee Block B
+</div>
+
+<div class="worker-location">
+🟡 Worker C - Break Area
+</div>
+
+<div class="worker-location">
+🔴 Worker D - Offline
+</div>
+
+</div>
+
+</section>
+
+<!-- REPORTS -->
+
+<section id="reports">
+
+<h2>Reports</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Total Workers</h3>
+
+<h1 id="reportWorkers">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Productivity</h3>
+
+<h1 id="reportProductivity">100%</h1>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
